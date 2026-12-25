@@ -35,14 +35,12 @@
             padding-bottom: 50px;
         }
 
-        /* Header */
         header {
             background: linear-gradient(135deg, #ffe5ec 0%, #ffc2d1 100%);
             text-align: center;
             padding: 30px 15px;
             border-bottom: 3px dashed var(--primary-pink);
             box-shadow: 0 4px 15px rgba(255, 133, 162, 0.2);
-            position: relative;
         }
 
         .shop-title {
@@ -70,16 +68,20 @@
             margin-top: 8px;
             font-size: 1rem;
             color: var(--text-color);
-            background: rgba(255, 255, 255, 0.7);
+            background: rgba(255, 255, 255, 0.8);
             display: inline-block;
-            padding: 5px 18px;
+            padding: 6px 18px;
             border-radius: 20px;
             border: 1px solid var(--border-color);
         }
 
-        /* Shipping Info Banner */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
         .info-banner {
-            max-width: 900px;
             margin: 20px auto;
             background: #fff;
             border: 2px solid var(--border-color);
@@ -118,13 +120,6 @@
             font-weight: 700;
         }
 
-        /* Product Grid */
-        .container {
-            max-width: 1000px;
-            margin: 0 auto;
-            padding: 0 15px;
-        }
-
         .product-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
@@ -141,7 +136,6 @@
             transition: transform 0.25s ease;
             display: flex;
             flex-direction: column;
-            position: relative;
         }
 
         .product-card:hover {
@@ -157,7 +151,6 @@
             width: 100%;
             height: 210px;
             background: #ffe5ec;
-            overflow: hidden;
         }
 
         .product-img {
@@ -211,7 +204,6 @@
             font-size: 1.1rem;
             font-weight: 700;
             margin-bottom: 6px;
-            color: var(--text-color);
         }
 
         .product-price {
@@ -230,10 +222,6 @@
             font-size: 0.95rem;
             cursor: pointer;
             transition: all 0.2s;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 6px;
         }
 
         .btn-gom {
@@ -241,17 +229,9 @@
             color: var(--gom-text);
         }
 
-        .btn-gom:hover:not(:disabled) {
-            background: #8ecae6;
-        }
-
         .btn-le {
             background: var(--primary-pink);
             color: #fff;
-        }
-
-        .btn-le:hover:not(:disabled) {
-            background: var(--dark-pink);
         }
 
         .buy-btn:disabled {
@@ -260,7 +240,6 @@
             cursor: not-allowed;
         }
 
-        /* Modal Styles */
         .modal-overlay {
             display: none;
             position: fixed;
@@ -281,7 +260,6 @@
             max-width: 450px;
             padding: 25px;
             position: relative;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
             max-height: 90vh;
             overflow-y: auto;
         }
@@ -302,7 +280,6 @@
             font-weight: 700;
             color: var(--dark-pink);
             cursor: pointer;
-            font-size: 1.1rem;
         }
 
         .modal-title {
@@ -330,7 +307,6 @@
             display: block;
             font-weight: 700;
             margin-bottom: 5px;
-            font-size: 0.95rem;
         }
 
         .form-control {
@@ -340,11 +316,6 @@
             border-radius: 14px;
             font-size: 0.95rem;
             outline: none;
-            color: var(--text-color);
-        }
-
-        .form-control:focus {
-            border-color: var(--dark-pink);
         }
 
         .submit-btn {
@@ -357,14 +328,8 @@
             font-size: 1.05rem;
             font-weight: 700;
             cursor: pointer;
-            transition: background 0.2s;
         }
 
-        .submit-btn:hover {
-            background: #e03e6b;
-        }
-
-        /* Admin Tabs & Tables */
         .admin-tabs {
             display: flex;
             gap: 10px;
@@ -379,5 +344,46 @@
             border-radius: 12px;
             border: 1px solid var(--border-color);
             background: var(--bg-pink);
-            color: var(--text-color);
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .tab-btn.active {
+            background: var(--dark-pink);
+            color: #fff;
+        }
+
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            font-size: 0.9rem;
+        }
+
+        th, td {
+            border: 1px solid var(--border-color);
+            padding: 8px 10px;
+            text-align: left;
+        }
+
+        th { background: var(--soft-pink); color: var(--dark-pink); }
+
+        .action-btn {
+            padding: 4px 8px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 0.8rem;
+        }
+
+        .btn-del { background: #ffccd5; color: #800f2f; }
+        .btn-toggle { background: #d8f3dc; color: #1b4332; }
+
+        .admin-add-form {
+            display: grid;
             
+        
